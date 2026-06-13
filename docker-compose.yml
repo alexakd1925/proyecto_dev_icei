@@ -1,6 +1,6 @@
 services:
   mi-app-web:
-    image: alexacademy33/servidor-nginx-web1
+    image: alexacademy33/servidor-nginx-web1:1.0
     container_name: app-produccion
     ports:
       - "80:80"
