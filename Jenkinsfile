@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "alexacademy33/servidor-nginx-web1"
+        DOCKER_IMAGE = "alexacademy33/servidor-nginx-web1:1.0"
         DOCKER_CREDS = credentials('docker-hub-credentials')
     }
 
